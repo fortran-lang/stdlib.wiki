@@ -49,6 +49,7 @@ In order to more easily judge how Fortran developers actually use Fortran in rea
 | [fox](https://github.com/andreww/fox) | 45 | 8 |
 | [FEconv](https://github.com/victorsndvg/FEconv) | 44 | 4 |
 | [lesgo](https://github.com/lesgo-jhu/lesgo) | 44 | 7 |
+| [FV3-GFS](https://github.com/NOAA-EMC/fv3gfs) | 43 | 1
 | [tsunami](https://github.com/modern-fortran/tsunami) | 40 | 1 |
 | [fdict](https://github.com/zerothi/fdict) | 39 | 1 |
 | [CFD](https://github.com/liruipengyu/CFD) | 39 | 1 |
