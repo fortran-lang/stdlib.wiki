@@ -6,7 +6,7 @@ In order to more easily judge how Fortran developers actually use Fortran in rea
 | [LAPACK](https://github.com/Reference-LAPACK/lapack) | 486 | 43 |
 | [functional-fortran](https://github.com/wavebitscientific/functional-fortran) | 266 | 1 |
 | [Quantum ESPRESSO](https://github.com/QEF/q-e) | 219 | 46 |
-| [json-fortran](https://github.com/jacobwilliams/json-fortran) | 178 | 44 |
+| [json-fortran](https://github.com/jacobwilliams/json-fortran) | 178 | 4 |
 | [cp2k](https://github.com/cp2k/cp2k) | 167 | 41 |
 | [fortran-utils](https://github.com/certik/fortran-utils/) | 123 | 5 |
 | [neural-fortran](https://github.com/modern-fortran/neural-fortran) | 111 | 5
