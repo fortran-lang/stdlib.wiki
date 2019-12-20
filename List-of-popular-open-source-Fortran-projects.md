@@ -9,7 +9,8 @@ In order to more easily judge how Fortran developers actually use Fortran in rea
 | [json-fortran](https://github.com/jacobwilliams/json-fortran) | 178 | 4 |
 | [cp2k](https://github.com/cp2k/cp2k) | 167 | 41 |
 | [fortran-utils](https://github.com/certik/fortran-utils/) | 123 | 5 |
-| [neural-fortran](https://github.com/modern-fortran/neural-fortran) | 111 | 5
+| [neural-fortran](https://github.com/modern-fortran/neural-fortran) | 111 | 5 |
+| [Castro](https://github.com/AMReX-Astro/Castro) | 100 | 30 |
 | [ABINIT](https://github.com/abinit/abinit) | 97 | 23 |
 | [FLAP](https://github.com/szaghi/FLAP) | 85 | 5 |
 | [OFF](https://github.com/szaghi/OFF) | 76 | 2 |
