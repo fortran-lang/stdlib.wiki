@@ -32,6 +32,7 @@ In order to more easily judge how Fortran developers actually use Fortran in rea
 | [numerical-methods-fortran](https://github.com/planelles20/numerical-methods-fortran) | 31 | 1 |
 | [Truchas](https://github.com/truchas/truchas-release) | 30 | 8 |
 | [slsqp](https://github.com/jacobwilliams/slsqp) | 30 | 2 |
+| [fortran-csv-module](https://github.com/jacobwilliams/fortran-csv-module) | 30 | 3 |
 | [FMS](https://github.com/NOAA-GFDL/FMS) | 29 | 27 |
 | [SNAP](https://github.com/lanl/SNAP) | 29 | 6 |
 
