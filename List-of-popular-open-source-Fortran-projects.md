@@ -8,6 +8,7 @@ In order to more easily judge how Fortran developers actually use Fortran in rea
 | [Quantum ESPRESSO](https://github.com/QEF/q-e) | 219 | 46 |
 | [json-fortran](https://github.com/jacobwilliams/json-fortran) | 178 | 4 |
 | [cp2k](https://github.com/cp2k/cp2k) | 167 | 41 |
+| [fortran2018-examples](https://github.com/scivision/fortran2018-examples) | 164 | 1 |
 | [fortran-utils](https://github.com/certik/fortran-utils/) | 123 | 5 |
 | [neural-fortran](https://github.com/modern-fortran/neural-fortran) | 111 | 5 |
 | [Castro](https://github.com/AMReX-Astro/Castro) | 100 | 30 |
