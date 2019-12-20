@@ -27,6 +27,7 @@ In order to more easily judge how Fortran developers actually use Fortran in rea
 | [tsunami](https://github.com/modern-fortran/tsunami) | 40 | 1 |
 | [fdict](https://github.com/zerothi/fdict) | 39 | 1 |
 | [CFD](https://github.com/liruipengyu/CFD) | 39 | 1 |
+| [coretran](https://github.com/leonfoks/coretran) | 39 | 2 |
 | [TRACMASS](https://github.com/TRACMASS/tracmass) | 31 | 3 |
 | [Truchas](https://github.com/truchas/truchas-release) | 30 | 8 |
 | [FMS](https://github.com/NOAA-GFDL/FMS) | 29 | 27 |
