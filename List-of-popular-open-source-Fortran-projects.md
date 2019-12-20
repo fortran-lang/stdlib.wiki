@@ -3,8 +3,10 @@ In order to more easily judge how Fortran developers actually use Fortran in rea
 
 | Project | Stars | Contributors |
 | --- | ---:| ---:|
+| [OpenBLAS](https://github.com/xianyi/OpenBLAS) | 3071 | 128
 | [fortran-machine](https://github.com/mapmeld/fortran-machine) | 494 | 2 |
 | [LAPACK](https://github.com/Reference-LAPACK/lapack) | 486 | 43 |
+| [WRF](https://github.com/wrf-model/WRF) | 338 | 45
 | [functional-fortran](https://github.com/wavebitscientific/functional-fortran) | 266 | 1 |
 | [Quantum ESPRESSO](https://github.com/QEF/q-e) | 219 | 46 |
 | [json-fortran](https://github.com/jacobwilliams/json-fortran) | 178 | 4 |
@@ -15,6 +17,7 @@ In order to more easily judge how Fortran developers actually use Fortran in rea
 | [SHTOOLS](https://github.com/SHTOOLS/SHTOOLS) | 118 | 8 |
 | [OpenCoarrays](https://github.com/sourceryinstitute/OpenCoarrays) | 117 | 14 |
 | [neural-fortran](https://github.com/modern-fortran/neural-fortran) | 111 | 5 |
+| [CTSM](https://github.com/ESCOMP/CTSM) | 102 | 22
 | [Castro](https://github.com/AMReX-Astro/Castro) | 100 | 30 |
 | [ABINIT](https://github.com/abinit/abinit) | 97 | 23 |
 | [FLAP](https://github.com/szaghi/FLAP) | 85 | 5 |
@@ -22,11 +25,13 @@ In order to more easily judge how Fortran developers actually use Fortran in rea
 | [FOODIE](https://github.com/Fortran-FOSS-Programmers/FOODIE) | 80 | 3 |
 | [forpy](https://github.com/ylikx/forpy) | 77 | 4 |
 | [OFF](https://github.com/szaghi/OFF) | 76 | 2 |
+| [WAVEWATCH III](https://github.com/NOAA-EMC/WW3) | 76 | 12
 | [MOM6](https://github.com/NOAA-GFDL/MOM6) | 75| 41 |
 | [VTKFortran](https://github.com/szaghi/VTKFortran) | 72 | 3 |
 | [datetime-fortran](https://github.com/wavebitscientific/datetime-fortran) | 70 | 6 |
 | [Fortran-Astrodynamics-Toolkit](https://github.com/jacobwilliams/Fortran-Astrodynamics-Toolkit) | 68 | 1 |
 | [pyplot-fortran](https://github.com/jacobwilliams/pyplot-fortran) | 66 | 5 |
+| [WPS](https://github.com/wrf-model/WPS) | 65 | 10
 | [pFUnit](https://github.com/Goddard-Fortran-Ecosystem/pFUnit) | 61 | 13 |
 | [tcp-client-server](https://github.com/modern-fortran/tcp-client-server) | 58 | 1
 | [ftl](https://github.com/SCM-NV/ftl) | 57 | 2 |
@@ -46,6 +51,7 @@ In order to more easily judge how Fortran developers actually use Fortran in rea
 | [numerical-methods-fortran](https://github.com/planelles20/numerical-methods-fortran) | 31 | 1 |
 | [Truchas](https://github.com/truchas/truchas-release) | 30 | 8 |
 | [slsqp](https://github.com/jacobwilliams/slsqp) | 30 | 2 |
+| [ROMS](https://github.com/kshedstrom/roms) | 30 | 4
 | [fortran-csv-module](https://github.com/jacobwilliams/fortran-csv-module) | 30 | 3 |
 | [FMS](https://github.com/NOAA-GFDL/FMS) | 29 | 27 |
 | [SNAP](https://github.com/lanl/SNAP) | 29 | 6 |
