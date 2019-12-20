@@ -1,4 +1,4 @@
-In order to more easily judge how Fortran developers actually use Fortran in real production codes (this can be useful for issues like #25), let's maintain a list of popular open source Fortran projects here, sorted by the number of stars at GitHub (in parentheses):
+In order to more easily judge how Fortran developers actually use Fortran in real production codes (this can be useful for issues like #25), let's maintain a list of popular open source Fortran projects here (GitHub lists Fortran as the majority language), sorted by the number of stars at GitHub (in parentheses):
 
 
 | Project | Stars | Contributors |
