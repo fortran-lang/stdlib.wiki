@@ -22,6 +22,7 @@ In order to more easily judge how Fortran developers actually use Fortran in rea
 | [tsunami](https://github.com/modern-fortran/tsunami) | 40 | 1
 | [TRACMASS](https://github.com/TRACMASS/tracmass) | 31 | 3 |
 | [Truchas](https://github.com/truchas/truchas-release) | 30 | 8 |
+| [FMS](https://github.com/NOAA-GFDL/FMS) | 29 | 27 |
 | [SNAP](https://github.com/lanl/SNAP) | 29 | 6 |
 
 Note: My guess is that most Fortran codes are actually not open source, but rather maintained at big labs and corporations. But it is still useful to at least be able to see the open source landscape.
