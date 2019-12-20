@@ -17,6 +17,7 @@ In order to more easily judge how Fortran developers actually use Fortran in rea
 | [MOM6](https://github.com/NOAA-GFDL/MOM6) | 75| 41 |
 | [VTKFortran](https://github.com/szaghi/VTKFortran) | 72 | 3 |
 | [datetime-fortran](https://github.com/wavebitscientific/datetime-fortran) | 70 | 6 |
+| [pFUnit](https://github.com/Goddard-Fortran-Ecosystem/pFUnit) | 61 | 13 |
 | [tcp-client-server](https://github.com/modern-fortran/tcp-client-server) | 58 | 1
 | [ftl](https://github.com/SCM-NV/ftl) | 57 | 2 |
 | [OpenCMISS](https://github.com/OpenCMISS/cm) | 56 | 25 |
