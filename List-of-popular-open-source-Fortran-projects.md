@@ -23,6 +23,7 @@ In order to more easily judge how Fortran developers actually use Fortran in rea
 | [StringiFor](https://github.com/szaghi/StringiFor) | 55 | 5 |
 | [fox](https://github.com/andreww/fox) | 45 | 8 |
 | [FEconv](https://github.com/victorsndvg/FEconv) | 44 | 4 |
+| [lesgo](https://github.com/lesgo-jhu/lesgo) | 44 | 7 |
 | [tsunami](https://github.com/modern-fortran/tsunami) | 40 | 1
 | [TRACMASS](https://github.com/TRACMASS/tracmass) | 31 | 3 |
 | [Truchas](https://github.com/truchas/truchas-release) | 30 | 8 |
