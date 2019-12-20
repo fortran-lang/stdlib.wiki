@@ -32,6 +32,7 @@ In order to more easily judge how Fortran developers actually use Fortran in rea
 | [ftl](https://github.com/SCM-NV/ftl) | 57 | 2 |
 | [OpenCMISS](https://github.com/OpenCMISS/cm) | 56 | 25 |
 | [StringiFor](https://github.com/szaghi/StringiFor) | 55 | 5 |
+| [wrf_hydro_nwm_public](https://github.com/NCAR/wrf_hydro_nwm_public) | 53 | 22 |
 | [SciFortran](https://github.com/aamaricci/SciFortran) | 50 | 2 |
 | [bandup](https://github.com/band-unfolding/bandup) | 49 | 3 |
 | [fox](https://github.com/andreww/fox) | 45 | 8 |
