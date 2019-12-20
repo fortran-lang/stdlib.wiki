@@ -35,6 +35,7 @@ In order to more easily judge how Fortran developers actually use Fortran in rea
 | [fortran-csv-module](https://github.com/jacobwilliams/fortran-csv-module) | 30 | 3 |
 | [FMS](https://github.com/NOAA-GFDL/FMS) | 29 | 27 |
 | [SNAP](https://github.com/lanl/SNAP) | 29 | 6 |
+| [freeCappuccino](https://github.com/nikola-m/freeCappuccino) | 29 | 1 |
 
 Note: Probably most Fortran codes are actually not open source, but rather maintained at big labs and corporations. But it is still useful to at least be able to see the open source landscape.
 
