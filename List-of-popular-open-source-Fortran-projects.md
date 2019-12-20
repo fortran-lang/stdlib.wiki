@@ -17,6 +17,7 @@ In order to more easily judge how Fortran developers actually use Fortran in rea
 | [Castro](https://github.com/AMReX-Astro/Castro) | 100 | 30 |
 | [ABINIT](https://github.com/abinit/abinit) | 97 | 23 |
 | [FLAP](https://github.com/szaghi/FLAP) | 85 | 5 |
+| [bspline-fortran](https://github.com/jacobwilliams/bspline-fortran) | 83 | 1 |
 | [OFF](https://github.com/szaghi/OFF) | 76 | 2 |
 | [MOM6](https://github.com/NOAA-GFDL/MOM6) | 75| 41 |
 | [VTKFortran](https://github.com/szaghi/VTKFortran) | 72 | 3 |
