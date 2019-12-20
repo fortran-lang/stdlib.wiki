@@ -12,6 +12,7 @@ In order to more easily judge how Fortran developers actually use Fortran in rea
 | [ABINIT](https://github.com/abinit/abinit) | 97 | 23 |
 | [FLAP](https://github.com/szaghi/FLAP) | 85 | 5 |
 | [OFF](https://github.com/szaghi/OFF) | 76 | 2 |
+| [MOM6](https://github.com/NOAA-GFDL/MOM6) | 75| 41 |
 | [VTKFortran](https://github.com/szaghi/VTKFortran) | 72 | 3 |
 | [datetime-fortran](https://github.com/wavebitscientific/datetime-fortran) | 70 | 6 |
 | [tcp-client-server](https://github.com/modern-fortran/tcp-client-server) | 58 | 1
