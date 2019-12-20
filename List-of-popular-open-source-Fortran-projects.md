@@ -11,6 +11,7 @@ In order to more easily judge how Fortran developers actually use Fortran in rea
 | [fortran2018-examples](https://github.com/scivision/fortran2018-examples) | 164 | 1 |
 | [gtk-fortran](https://github.com/vmagnin/gtk-fortran) | 147 | 4 |
 | [fortran-utils](https://github.com/certik/fortran-utils/) | 123 | 5 |
+| [SHTOOLS](https://github.com/SHTOOLS/SHTOOLS) | 118 | 8 |
 | [OpenCoarrays](https://github.com/sourceryinstitute/OpenCoarrays) | 117 | 14 |
 | [neural-fortran](https://github.com/modern-fortran/neural-fortran) | 111 | 5 |
 | [Castro](https://github.com/AMReX-Astro/Castro) | 100 | 30 |
