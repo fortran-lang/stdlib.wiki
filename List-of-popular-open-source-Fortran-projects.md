@@ -16,7 +16,9 @@ In order to more easily judge how Fortran developers actually use Fortran in rea
 | [fortran-utils](https://github.com/certik/fortran-utils/) | 123 | 5 |
 | [SHTOOLS](https://github.com/SHTOOLS/SHTOOLS) | 118 | 8 |
 | [OpenCoarrays](https://github.com/sourceryinstitute/OpenCoarrays) | 117 | 14 |
+| [MPAS](https://github.com/MPAS-Dev/MPAS-Model) | 111 | 37
 | [neural-fortran](https://github.com/modern-fortran/neural-fortran) | 111 | 5 |
+| [NetCDF-Fortran](https://github.com/Unidata/netcdf-fortran) | 105 | 17
 | [CTSM](https://github.com/ESCOMP/CTSM) | 102 | 22
 | [Castro](https://github.com/AMReX-Astro/Castro) | 100 | 30 |
 | [ABINIT](https://github.com/abinit/abinit) | 97 | 23 |
@@ -47,6 +49,7 @@ In order to more easily judge how Fortran developers actually use Fortran in rea
 | [fdict](https://github.com/zerothi/fdict) | 39 | 1 |
 | [CFD](https://github.com/liruipengyu/CFD) | 39 | 1 |
 | [coretran](https://github.com/leonfoks/coretran) | 39 | 2 |
+| [ICAR](https://github.com/NCAR/icar) | 39 | 7
 | [TRACMASS](https://github.com/TRACMASS/tracmass) | 31 | 3 |
 | [numerical-methods-fortran](https://github.com/planelles20/numerical-methods-fortran) | 31 | 1 |
 | [Truchas](https://github.com/truchas/truchas-release) | 30 | 8 |
