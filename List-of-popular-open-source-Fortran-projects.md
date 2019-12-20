@@ -21,6 +21,7 @@ In order to more easily judge how Fortran developers actually use Fortran in rea
 | [ftl](https://github.com/SCM-NV/ftl) | 57 | 2 |
 | [OpenCMISS](https://github.com/OpenCMISS/cm) | 56 | 25 |
 | [StringiFor](https://github.com/szaghi/StringiFor) | 55 | 5 |
+| [fox](https://github.com/andreww/fox) | 45 | 8 |
 | [tsunami](https://github.com/modern-fortran/tsunami) | 40 | 1
 | [TRACMASS](https://github.com/TRACMASS/tracmass) | 31 | 3 |
 | [Truchas](https://github.com/truchas/truchas-release) | 30 | 8 |
