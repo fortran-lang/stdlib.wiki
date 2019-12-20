@@ -28,3 +28,5 @@ Note: My guess is that most Fortran codes are actually not open source, but rath
 Note: The number of stars roughly correspond to how many people find the project interesting. The longer the project is at GitHub, the more stars it generally gets, so it is not completely fair to compare a 10 year old project with a 0.5 year old project in terms of stars. Also some projects game the number of stars (ask people to star the project, etc.).
 
 Note: The number of contributors correspond to how healthy the project is in terms of development and it is a proxy how many users the project actually has (typically a small percentage of users contribute fixes back to the project and increase the contributor number). The contributor number that GitHub displays might not be the complete number, as some projects had lots of contributors before moving to git and GitHub.
+
+Discussion: you can discuss this list at the associated issue https://github.com/fortran-lang/stdlib/issues/28.
