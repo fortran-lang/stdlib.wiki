@@ -12,10 +12,13 @@ In order to more easily judge how Fortran developers actually use Fortran in rea
 | [json-fortran](https://github.com/jacobwilliams/json-fortran) | 178 | 4 |
 | [cp2k](https://github.com/cp2k/cp2k) | 167 | 41 |
 | [fortran2018-examples](https://github.com/scivision/fortran2018-examples) | 164 | 1 |
+| [NASTRAN-95](https://github.com/nasa/NASTRAN-95) | 156 | 1
 | [gtk-fortran](https://github.com/vmagnin/gtk-fortran) | 147 | 4 |
+| [CFL3D](https://github.com/nasa/CFL3D) | 130 | 2
 | [fortran-utils](https://github.com/certik/fortran-utils/) | 123 | 5 |
 | [SHTOOLS](https://github.com/SHTOOLS/SHTOOLS) | 118 | 8 |
 | [OpenCoarrays](https://github.com/sourceryinstitute/OpenCoarrays) | 117 | 14 |
+| [NASTRAN-93](https://github.com/nasa/NASTRAN-93) | 113 | 1
 | [MPAS](https://github.com/MPAS-Dev/MPAS-Model) | 111 | 37
 | [neural-fortran](https://github.com/modern-fortran/neural-fortran) | 111 | 5 |
 | [NetCDF-Fortran](https://github.com/Unidata/netcdf-fortran) | 105 | 17
@@ -55,6 +58,7 @@ In order to more easily judge how Fortran developers actually use Fortran in rea
 | [Truchas](https://github.com/truchas/truchas-release) | 30 | 8 |
 | [slsqp](https://github.com/jacobwilliams/slsqp) | 30 | 2 |
 | [ROMS](https://github.com/kshedstrom/roms) | 30 | 4
+| [GFR](https://github.com/nasa/GFR) | 30 | 2
 | [fortran-csv-module](https://github.com/jacobwilliams/fortran-csv-module) | 30 | 3 |
 | [FMS](https://github.com/NOAA-GFDL/FMS) | 29 | 27 |
 | [SNAP](https://github.com/lanl/SNAP) | 29 | 6 |
