@@ -3,6 +3,7 @@ In order to more easily judge how Fortran developers actually use Fortran in rea
 
 | Project | Stars | Contributors |
 | --- | ---:| ---:|
+| [fortran-machine](https://github.com/mapmeld/fortran-machine) | 494 | 2 |
 | [LAPACK](https://github.com/Reference-LAPACK/lapack) | 486 | 43 |
 | [functional-fortran](https://github.com/wavebitscientific/functional-fortran) | 266 | 1 |
 | [Quantum ESPRESSO](https://github.com/QEF/q-e) | 219 | 46 |
