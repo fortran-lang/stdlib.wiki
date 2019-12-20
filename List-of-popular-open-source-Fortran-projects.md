@@ -19,6 +19,7 @@ In order to more easily judge how Fortran developers actually use Fortran in rea
 | [FLAP](https://github.com/szaghi/FLAP) | 85 | 5 |
 | [bspline-fortran](https://github.com/jacobwilliams/bspline-fortran) | 83 | 1 |
 | [FOODIE](https://github.com/Fortran-FOSS-Programmers/FOODIE) | 80 | 3 |
+| [forpy](https://github.com/ylikx/forpy) | 77 | 4 |
 | [OFF](https://github.com/szaghi/OFF) | 76 | 2 |
 | [MOM6](https://github.com/NOAA-GFDL/MOM6) | 75| 41 |
 | [VTKFortran](https://github.com/szaghi/VTKFortran) | 72 | 3 |
