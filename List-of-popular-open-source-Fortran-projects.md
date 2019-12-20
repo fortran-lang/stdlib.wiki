@@ -13,6 +13,7 @@ In order to more easily judge how Fortran developers actually use Fortran in rea
 | [cp2k](https://github.com/cp2k/cp2k) | 167 | 41 |
 | [fortran2018-examples](https://github.com/scivision/fortran2018-examples) | 164 | 1 |
 | [NASTRAN-95](https://github.com/nasa/NASTRAN-95) | 156 | 1
+| [NWChem](https://github.com/nwchemgit/nwchem) | 147 | 45
 | [gtk-fortran](https://github.com/vmagnin/gtk-fortran) | 147 | 4 |
 | [CFL3D](https://github.com/nasa/CFL3D) | 130 | 2
 | [fortran-utils](https://github.com/certik/fortran-utils/) | 123 | 5 |
