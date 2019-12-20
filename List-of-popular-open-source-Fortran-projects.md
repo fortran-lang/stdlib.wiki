@@ -1,0 +1,30 @@
+In order to more easily judge how Fortran developers actually use Fortran in real production codes (this can be useful for issues like #25), let's maintain a list of popular open source Fortran projects here, sorted by the number of stars at GitHub (in parentheses):
+
+
+| Project | Stars | Contributors |
+| --- | ---:| ---:|
+| [LAPACK](https://github.com/Reference-LAPACK/lapack) | 486 | 43 |
+| [functional-fortran](https://github.com/wavebitscientific/functional-fortran) | 266 | 1 |
+| [Quantum ESPRESSO](https://github.com/QEF/q-e) | 219 | 46 |
+| [cp2k](https://github.com/cp2k/cp2k) | 167 | 41 |
+| [fortran-utils](https://github.com/certik/fortran-utils/) | 123 | 5 |
+| [neural-fortran](https://github.com/modern-fortran/neural-fortran) | 111 | 5
+| [ABINIT](https://github.com/abinit/abinit) | 97 | 23 |
+| [FLAP](https://github.com/szaghi/FLAP) | 85 | 5 |
+| [OFF](https://github.com/szaghi/OFF) | 76 | 2 |
+| [VTKFortran](https://github.com/szaghi/VTKFortran) | 72 | 3 |
+| [datetime-fortran](https://github.com/wavebitscientific/datetime-fortran) | 70 | 6 |
+| [tcp-client-server](https://github.com/modern-fortran/tcp-client-server) | 58 | 1
+| [ftl](https://github.com/SCM-NV/ftl) | 57 | 2 |
+| [OpenCMISS](https://github.com/OpenCMISS/cm) | 56 | 25 |
+| [StringiFor](https://github.com/szaghi/StringiFor) | 55 | 5 |
+| [tsunami](https://github.com/modern-fortran/tsunami) | 40 | 1
+| [TRACMASS](https://github.com/TRACMASS/tracmass) | 31 | 3 |
+| [Truchas](https://github.com/truchas/truchas-release) | 30 | 8 |
+| [SNAP](https://github.com/lanl/SNAP) | 29 | 6 |
+
+Note: My guess is that most Fortran codes are actually not open source, but rather maintained at big labs and corporations. But it is still useful to at least be able to see the open source landscape.
+
+Note: The number of stars roughly correspond to how many people find the project interesting. The longer the project is at GitHub, the more stars it generally gets, so it is not completely fair to compare a 10 year old project with a 0.5 year old project in terms of stars. Also some projects game the number of stars (ask people to star the project, etc.).
+
+Note: The number of contributors correspond to how healthy the project is in terms of development and it is a proxy how many users the project actually has (typically a small percentage of users contribute fixes back to the project and increase the contributor number). The contributor number that GitHub displays might not be the complete number, as some projects had lots of contributors before moving to git and GitHub.
