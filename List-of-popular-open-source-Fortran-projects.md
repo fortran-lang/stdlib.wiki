@@ -47,6 +47,7 @@ In order to more easily judge how Fortran developers actually use Fortran in rea
 | [SciFortran](https://github.com/aamaricci/SciFortran) | 50 | 2 |
 | [bandup](https://github.com/band-unfolding/bandup) | 49 | 3 |
 | [fox](https://github.com/andreww/fox) | 45 | 8 |
+| [HANDE-QMC](https://github.com/hande-qmc/hande) | 44 | 12 |
 | [FEconv](https://github.com/victorsndvg/FEconv) | 44 | 4 |
 | [lesgo](https://github.com/lesgo-jhu/lesgo) | 44 | 7 |
 | [FV3-GFS](https://github.com/NOAA-EMC/fv3gfs) | 43 | 1
