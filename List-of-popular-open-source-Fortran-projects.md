@@ -19,11 +19,12 @@ In order to more easily judge how Fortran developers actually use Fortran in rea
 | [fortran-utils](https://github.com/certik/fortran-utils/) | 123 | 5 |
 | [SHTOOLS](https://github.com/SHTOOLS/SHTOOLS) | 118 | 8 |
 | [OpenCoarrays](https://github.com/sourceryinstitute/OpenCoarrays) | 117 | 14 |
-| [NASTRAN-93](https://github.com/nasa/NASTRAN-93) | 113 | 1
-| [MPAS](https://github.com/MPAS-Dev/MPAS-Model) | 111 | 37
+| [DFTB+](https://github.com/dftbplus/dftbplus) | 113 | 13 |
+| [NASTRAN-93](https://github.com/nasa/NASTRAN-93) | 113 | 1 |
+| [MPAS](https://github.com/MPAS-Dev/MPAS-Model) | 111 | 37 |
 | [neural-fortran](https://github.com/modern-fortran/neural-fortran) | 111 | 5 |
 | [NetCDF-Fortran](https://github.com/Unidata/netcdf-fortran) | 105 | 17
-| [CTSM](https://github.com/ESCOMP/CTSM) | 102 | 22
+| [CTSM](https://github.com/ESCOMP/CTSM) | 102 | 22 |
 | [Castro](https://github.com/AMReX-Astro/Castro) | 100 | 30 |
 | [ABINIT](https://github.com/abinit/abinit) | 97 | 23 |
 | [FLAP](https://github.com/szaghi/FLAP) | 85 | 5 |
