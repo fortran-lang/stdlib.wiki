@@ -31,4 +31,6 @@ open(unit = namelist_unit, file = trim(namelist_file), &
      status = 'old' , access = 'sequential', &  
      form   = 'formatted', action = 'read', &
      iostat = io_status )
+open(grads_dat_unit, file=trim(datfile), form="unformatted",access="direct",  &
+      recl=rec_length,status='unknown')
 ```
