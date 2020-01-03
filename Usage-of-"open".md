@@ -33,4 +33,8 @@ open(unit = namelist_unit, file = trim(namelist_file), &
      iostat = io_status )
 open(grads_dat_unit, file=trim(datfile), form="unformatted",access="direct",  &
       recl=rec_length,status='unknown')
+open(109,form="unformatted",file=filename_factor,access="direct",recl=8)
+open(19,file='plumegen9.'//cixx//'.gra',         &
+     form='unformatted',access='direct',status='unknown',  &
+     recl=4*nrectotal)
 ```
