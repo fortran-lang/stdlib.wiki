@@ -27,4 +27,8 @@ open(unit=nml_unit, file='namelist.da_rad_diags', status='old', form='formatted'
 open(unit_all,   file=trim(outname_all),  form='formatted', status='unknown')
 open(unit=unit, file='gen_be_ensmean_nl.nl', &
      form='formatted', status='old', action='read')
+open(unit = namelist_unit, file = trim(namelist_file), &  
+     status = 'old' , access = 'sequential', &  
+     form   = 'formatted', action = 'read', &
+     iostat = io_status )
 ```
