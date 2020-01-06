@@ -59,6 +59,7 @@ In order to more easily judge how Fortran developers actually use Fortran in rea
 | [SciFortran](https://github.com/aamaricci/SciFortran) | 50 | 2 |
 | [bandup](https://github.com/band-unfolding/bandup) | 49 | 3 |
 | [LaGriT](https://github.com/lanl/LaGriT) | 48 | 8 | 
+| [stdlib](https://github.com/fortran-lang/stdlib) | 47 | 7 | 
 | [clfortran](https://github.com/cass-support/clfortran) | 46 | 1 | 
 | [fox](https://github.com/andreww/fox) | 45 | 8 |
 | [HANDE-QMC](https://github.com/hande-qmc/hande) | 44 | 12 |
