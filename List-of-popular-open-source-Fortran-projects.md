@@ -83,6 +83,7 @@ In order to more easily judge how Fortran developers actually use Fortran in rea
 | [DBCSR](https://github.com/cp2k/dbcsr) | 32 | 14 | 
 | [GALAHAD](https://github.com/ralna/GALAHAD) | 32 | 1 | 
 | [node.fortran](https://github.com/IonicaBizau/node.fortran) | 32 | 1 |
+| [h5fortran](https://github.com/scivision/h5fortran) | 31 | 2 |
 | [kdtree2](https://github.com/jmhodges/kdtree2) | 31 | 1 | 
 | [numerical-methods-fortran](https://github.com/planelles20/numerical-methods-fortran) | 31 | 1 |
 | [TRACMASS](https://github.com/TRACMASS/tracmass) | 31 | 3 |
