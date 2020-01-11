@@ -99,6 +99,11 @@ In order to more easily judge how Fortran developers actually use Fortran in rea
 | [SNAP](https://github.com/lanl/SNAP) | 29 | 6 |
 | [freeCappuccino](https://github.com/nikola-m/freeCappuccino) | 29 | 1 |
 
+## Non Github projects
+| Project | Stars-equivalent | Contributors |
+| --- | ---:| ---:|
+| [MESA](http://mesa.sourceforge.net/index.html) | ~1000 users on [mailing list](http://mesa.sourceforge.net/prereqs.html#check-the-mesa-map) | 16 |
+
 
 Note: Probably most Fortran codes are actually not open source, but rather maintained at big labs and corporations. But it is still useful to at least be able to see the open source landscape.
 
