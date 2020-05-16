@@ -42,17 +42,17 @@ end type Sparse_COO_t
 ```
 Attributes
 
-##
+***
 **values** Complex, dynamically allocated, rank 1 array.
 
 The non-zero values of the matrix A in any order.
 
-##
+***
 **rows** Integer, dynamically allocated, rank 1 array.
 
 The corresponding row indices of the values stored in the array _values_.
 
-##
+***
 **columns** Integer, dynamically allocated, rank 1 array.
 
 The corresponding column indices of the values stored in the arra _values_.
