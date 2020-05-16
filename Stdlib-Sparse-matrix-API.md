@@ -32,7 +32,7 @@ rows     An integer array of size nnz containing the row indices of the elements
 
 columns  An integer array of size nnz containing the column indices of the elements a_ij.
 
-The Sparse_COO_t type
+**The Sparse_COO_t type**
 ```javascript
 type :: Sparse_COO_t
    complex (kind = prec), allocatable, dimension (:) :: values
