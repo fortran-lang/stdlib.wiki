@@ -63,6 +63,10 @@ subroutine sparse_matmul_csr (a, b, c)
 
 end subroutine sparse_matmul_csr
 ```
+### Level 1 - Vector-vector operations
+### Level 2 - Matrix-vector operations
+### Level 3 - Matrix-matrix operations
+
 ## Utilities
 ## Input/Output
 
