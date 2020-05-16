@@ -39,7 +39,7 @@ ja	An integer array of size m+1 containing the index in the arrays values and ia
 ## Conversion subroutines
 ## Algebraic operations
 All the core routines work only with the COO format. All their input/output arguments are in the COO format. On the other the use of the supplied conversion routines and a generic interface makes the use of the core routines transparent for the end user.
-
+![fig01](https://user-images.githubusercontent.com/18605857/82125941-adc17900-977f-11ea-82b5-a5533b4a8418.png)
 ```javascript
 interface sparse_matmul
    module procedure sparse_matmul_csr
