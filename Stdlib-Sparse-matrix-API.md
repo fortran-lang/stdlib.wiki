@@ -1,5 +1,23 @@
 # Stdlib Sparse matrix API Specification
 
+## Introduction
+- [Stdlib Sparse matrix API Specification](#stdlib-sparse-matrix-api-specification)
+  * [Introduction](#introduction)
+  * [Goals](#goals)
+  * [Sparse matrix representations supported](#sparse-matrix-representations-supported)
+    + [Coordinate format (COO)](#coordinate-format--coo-)
+    + [Compressed Sparse Row (CSR)](#compressed-sparse-row--csr-)
+    + [Compressed Sparse Column (CSC)](#compressed-sparse-column--csc-)
+  * [Creational subroutines](#creational-subroutines)
+  * [Conversion subroutines](#conversion-subroutines)
+  * [Algebraic operations](#algebraic-operations)
+    + [Level 1 - Vector-vector operations](#level-1---vector-vector-operations)
+    + [Level 2 - Matrix-vector operations](#level-2---matrix-vector-operations)
+    + [Level 3 - Matrix-matrix operations](#level-3---matrix-matrix-operations)
+  * [Utilities](#utilities)
+  * [Input/Output](#input-output)
+  * [References](#references)
+
 ## Goals
 To be compact instead of being exhaustive. It aims at supplying Fortran users with a minimum (yet useful) number of routines and data structures related to sparse matrices storage and operations. This library is particularly targeted at a non-expert in numerical computation public. Thus we aim at having a simple and easy to use API. 
 
