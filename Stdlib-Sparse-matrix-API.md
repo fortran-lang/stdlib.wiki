@@ -32,6 +32,15 @@ rows     An integer array of size nnz containing the row indices of the elements
 
 columns  An integer array of size nnz containing the column indices of the elements a_ij.
 
+The Sparse_COO_t type
+```javascript
+type :: Sparse_COO_t
+   complex (kind = prec), allocatable, dimension (:) :: values
+   integer, allocatable, dimension (:) :: rows
+   columns, allocatable, dimension (:) :: columns
+end type Sparse_COO_t
+```
+
 ### Compressed Sparse Row (CSR)
 Given an m by n real or complex matrix A containing nnz nonzero elements with each element denoted by a_ij this format represents A using a set of three arrays: values, ja, and ia, as described below.
 
