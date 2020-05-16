@@ -40,6 +40,23 @@ type :: Sparse_COO_t
    columns, allocatable, dimension (:) :: columns
 end type Sparse_COO_t
 ```
+Attributes
+
+***
+**values** Complex, dynamically allocated, rank 1 array.
+
+The non-zero values of the matrix A in any order.
+
+***
+**rows** Integer, dynamically allocated, rank 1 array.
+
+The corresponding row indices of the values stored in the array _values_.
+
+***
+**columns** Integer, dynamically allocated, rank 1 array.
+
+The corresponding column indices of the values stored in the arra _values_.
+
 
 ### Compressed Sparse Row (CSR)
 Given an m by n real or complex matrix A containing nnz nonzero elements with each element denoted by a_ij this format represents A using a set of three arrays: values, ja, and ia, as described below.
