@@ -1,4 +1,4 @@
-# Stdlib Sparse matrix API
+# Stdlib Sparse matrix API Specification
 
 ## Goals
 To be compact instead of being exhaustive. It aims at supplying Fortran users with a minimum (yet useful) number of routines and data structures related to sparse matrices storage and operations. This library is particularly targeted at a non-expert in numerical computation public. Thus we aim at having a simple and easy to use API. 
