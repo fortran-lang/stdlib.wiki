@@ -5,14 +5,15 @@ To be compact instead of being exhaustive. It aims at supplying Fortran users wi
 
 ## Sparse matrix representations supported
 This section is based on Saad (1994). In that work, a much more complete and extensive list of formats is described. Here we take only the ones that we think are most useful at the moment.
+
 ### Coordinate format (COO)
 Given an m by n real or complex matrix A containing nnz nonzero elements with each element denoted by a_ij this format represents A using a set of three arrays: values, rows, and columns, as described below.
 
-values	A real/complex array of size nnz containing the matrix elements a_ij in any order.
+values   A real/complex array of size nnz containing the matrix elements a_ij in any order.
 
-rows	An integer array of size nnz containing the row indices of the elements a_ij.
+rows     An integer array of size nnz containing the row indices of the elements a_ij.
 
-columns	An integer array of size nnz containing the column indices of the elements a_ij.
+columns  An integer array of size nnz containing the column indices of the elements a_ij.
 
 ### Compressed Sparse Row (CSR)
 Given an m by n real or complex matrix A containing nnz nonzero elements with each element denoted by a_ij this format represents A using a set of three arrays: values, ja, and ia, as described below.
