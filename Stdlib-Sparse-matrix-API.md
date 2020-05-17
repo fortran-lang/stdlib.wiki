@@ -36,11 +36,11 @@ columns  An integer array of size nnz containing the column indices of the eleme
 
 **The Sparse_COO_t type**
 ```javascript
-type :: Sparse_COO_t
+type :: Sparse_Matrix_COO_t
    complex (kind = prec), allocatable, dimension (:) :: values
    integer, allocatable, dimension (:) :: rows
    integer, allocatable, dimension (:) :: columns
-end type Sparse_COO_t
+end type Sparse_Matrix_COO_t
 ```
 Attributes
 
@@ -83,9 +83,13 @@ ja	An integer array of size m+1 containing the index in the arrays values and ia
 
 ## Sorting
 ## Creational subroutines
+### Sparse_create_coo_matrix
+The subroutine Sparse_create_coo_matrix initializes a variable of type Sparse_Matrix_COO_t.
+
+
 ## Conversion subroutines
 ## Algebraic operations
-All the core routines work only with the COO format. All their input/output arguments are in the COO format. On the other the use of the supplied conversion routines and a generic interface makes the use of the core routines transparent for the end user.
+All the core routines work only with the COO format. All their input/output arguments are in the COO format. On the other hand, the use of the supplied conversion routines and a generic interface makes the use of the core routines transparent for the end-user.
 ![fig01](https://user-images.githubusercontent.com/18605857/82125941-adc17900-977f-11ea-82b5-a5533b4a8418.png)
 ```javascript
 interface sparse_matmul
