@@ -86,6 +86,18 @@ ja	An integer array of size m+1 containing the index in the arrays values and ia
 ### Sparse_matrix_create_coo
 The subroutine Sparse_matrix_create_coo initializes a variable of type Sparse_Matrix_COO_t.
 
+Syntax
+
+CALL Sparse_matrix_create_coo (a, nnz, err)
+
+Example
+
+type (Sparse_Matrix_COO_t) :: A
+integer :: ierr
+integer :: nnz
+
+CALL Sparse_matrix_create_coo (A, nnz, ierr)
+
 
 ## Conversion subroutines
 ## Algebraic operations
