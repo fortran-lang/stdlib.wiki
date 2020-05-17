@@ -88,15 +88,15 @@ The subroutine Sparse_matrix_create_coo initializes a variable of type Sparse_Ma
 
 Syntax
 
-CALL Sparse_matrix_create_coo (a, nnz, err)
+CALL Sparse_matrix_create_coo (a, m, n, err)
 
 Example
 
 type (Sparse_Matrix_COO_t) :: A
 integer :: ierr
-integer :: nnz
+integer :: m, n
 
-CALL Sparse_matrix_create_coo (A, nnz, ierr)
+CALL Sparse_matrix_create_coo (A, m, n, ierr)
 
 
 ## Conversion subroutines
