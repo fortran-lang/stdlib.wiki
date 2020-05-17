@@ -88,15 +88,15 @@ The subroutine Sparse_matrix_create_coo initializes a variable of type Sparse_Ma
 
 Syntax
 
-CALL Sparse_matrix_create_coo (a, m, n, err)
+CALL Sparse_matrix_create_coo (a, m, n, nnz, err)
 
 Example
 ```javascript
 type (Sparse_Matrix_COO_t) :: A
 integer :: ierr
-integer :: m, n
+integer :: m, n, nnz
 
-CALL Sparse_matrix_create_coo (A, m, n, ierr)
+CALL Sparse_matrix_create_coo (A, m, n, nnz, ierr)
 ```
 
 ## Conversion subroutines
