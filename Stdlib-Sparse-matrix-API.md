@@ -83,8 +83,8 @@ ja	An integer array of size m+1 containing the index in the arrays values and ia
 
 ## Sorting
 ## Creational subroutines
-### Sparse_create_coo_matrix
-The subroutine Sparse_create_coo_matrix initializes a variable of type Sparse_Matrix_COO_t.
+### Sparse_matrix_create_coo
+The subroutine Sparse_matrix_create_coo initializes a variable of type Sparse_Matrix_COO_t.
 
 
 ## Conversion subroutines
