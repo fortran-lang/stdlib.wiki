@@ -88,7 +88,17 @@ The subroutine Sparse_matrix_create_coo initializes a variable of type Sparse_Ma
 
 Syntax
 
-CALL Sparse_matrix_create_coo (a, m, n, nnz, err)
+CALL Sparse_matrix_create_coo (A, m, n, nnz, err)
+
+Arguments
+
+&nbsp;&nbsp;&nbsp; A &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; The new matrix to be created.
+
+&nbsp;&nbsp;&nbsp; m, n &nbsp;&nbsp;&nbsp; Integers, scalars corresponding to the dimensions of A.
+
+&nbsp;&nbsp;&nbsp; nnz &nbsp;&nbsp;&nbsp;&nbsp; Integer, scalar, the number of non-zero entries in A.
+
+&nbsp;&nbsp;&nbsp; err &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Integer, scalar, 0 if no error occurred.
 
 Example
 ```javascript
@@ -96,7 +106,7 @@ type (Sparse_Matrix_COO_t) :: A
 integer :: ierr
 integer :: m, n, nnz
 
-CALL Sparse_matrix_create_coo (A, m, n, nnz, ierr)
+call Sparse_matrix_create_coo (A, m, n, nnz, ierr)
 ```
 
 ## Conversion subroutines
