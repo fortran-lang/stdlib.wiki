@@ -80,6 +80,7 @@ ia 	An integer array of size nnz containing the row indices of the elements a_ij
 
 ja	An integer array of size m+1 containing the index in the arrays values and ia where each column starts. The value at ja(m+1)  always has the value ja(1)+nnz.
 
+## Sorting
 ## Creational subroutines
 ## Conversion subroutines
 ## Algebraic operations
