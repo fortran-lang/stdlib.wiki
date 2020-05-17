@@ -102,11 +102,18 @@ Arguments
 
 Example
 ```javascript
-type (Sparse_Matrix_COO_t) :: A
-integer :: ierr
-integer :: m, n, nnz
+program Test_sparse
+   type (Sparse_Matrix_COO_t) :: A
+   integer :: ierr
+   integer :: m, n, nnz
 
-call Sparse_matrix_create_coo (A, m, n, nnz, ierr)
+   m = 1_090_920
+   n = 1_090_920
+   nnz = 3_083_796
+
+   call Sparse_matrix_create_coo (A, m, n, nnz, ierr)
+
+end program Test_sparse
 ```
 
 ## Conversion subroutines
