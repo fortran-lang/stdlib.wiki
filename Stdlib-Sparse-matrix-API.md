@@ -39,11 +39,12 @@ columns  An integer array of size nnz containing the column indices of the eleme
 type :: Sparse_COO_t
    complex (kind = prec), allocatable, dimension (:) :: values
    integer, allocatable, dimension (:) :: rows
-   columns, allocatable, dimension (:) :: columns
+   integer, allocatable, dimension (:) :: columns
 end type Sparse_COO_t
 ```
 Attributes
 
+**Need to discuss sizes for _integer_.
 ***
 **values** Complex, dynamically allocated, rank 1 array.
 
