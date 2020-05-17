@@ -91,15 +91,13 @@ Syntax
 CALL Sparse_matrix_create_coo (a, m, n, err)
 
 Example
-
-TYPE (Sparse_Matrix_COO_t) :: A
-
-INTEGER :: ierr
-
-INTEGER :: m, n
+```javascript
+type (Sparse_Matrix_COO_t) :: A
+integer :: ierr
+integer :: m, n
 
 CALL Sparse_matrix_create_coo (A, m, n, ierr)
-
+```
 
 ## Conversion subroutines
 ## Algebraic operations
