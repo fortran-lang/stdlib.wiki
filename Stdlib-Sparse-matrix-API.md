@@ -1,5 +1,7 @@
 # Stdlib Sparse matrix API Specification
 
+https://github.com/fortran-lang/stdlib/issues/38
+
 ## Introduction
 
 - [Goals](#goals)
