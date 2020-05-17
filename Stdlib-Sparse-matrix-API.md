@@ -92,9 +92,11 @@ CALL Sparse_matrix_create_coo (a, m, n, err)
 
 Example
 
-type (Sparse_Matrix_COO_t) :: A
-integer :: ierr
-integer :: m, n
+TYPE (Sparse_Matrix_COO_t) :: A
+
+INTEGER :: ierr
+
+INTEGER :: m, n
 
 CALL Sparse_matrix_create_coo (A, m, n, ierr)
 
