@@ -172,6 +172,62 @@ end program Test_sparse
 ## Algebraic operations
 All the core routines work only with the COO format. All their input/output arguments are in the COO format. On the other hand, the use of the supplied conversion routines and a generic interface makes the use of the core routines transparent for the end-user.
 ![fig01](https://user-images.githubusercontent.com/18605857/82125941-adc17900-977f-11ea-82b5-a5533b4a8418.png)
+
+### Level 1 - Vector-vector operations
+Function Name
+
+Syntax
+
+Arguments
+
+Return value
+
+Description
+
+### Level 2 - Matrix-vector operations
+### Level 3 - Matrix-matrix operations
+
+### Sparse_matmul_coo
+The subroutine Sparse_matmul_coo performs matrix multiplication of two Sparse_Matrix_COO_t.
+
+**Syntax**
+
+CALL Sparse_matmul_coo (A, B, C, err)
+
+**Arguments**
+
+&nbsp;&nbsp;&nbsp; A &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; A Sparse_Matrix_COO_t. 
+
+&nbsp;&nbsp;&nbsp; B &nbsp;&nbsp;&nbsp; A Sparse_Matrix_COO_t.
+
+&nbsp;&nbsp;&nbsp; C &nbsp;&nbsp;&nbsp;&nbsp; A Sparse_Matrix_COO_t.
+
+&nbsp;&nbsp;&nbsp; err &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Integer, scalar, 0 if no error occurred.
+
+**Example**
+```javascript
+program Test_sparse
+   type (Sparse_Matrix_COO_t) :: A, B, C
+   integer :: ierr
+   integer :: m, n, nnz
+
+   m = 100
+   n = 300
+   nnz = 952
+   call Sparse_matrix_create_coo (A, m, n, nnz, ierr)
+
+   m = 300
+   n = 500
+   nnz = 1320
+   call Sparse_matrix_create_coo (A, m, n, nnz, ierr)
+
+   !...Populate matrices A and B
+
+   call Sparse_matmul_coo (A, B, C, ierr) ! Matrix C is initialized in Sparse_matmul_coo
+
+end program Test_sparse
+```
+
 ```javascript
 interface sparse_matmul
    module procedure sparse_matmul_csr
@@ -195,19 +251,6 @@ subroutine sparse_matmul_csr (a, b, c)
 
 end subroutine sparse_matmul_csr
 ```
-### Level 1 - Vector-vector operations
-Function Name
-
-Syntax
-
-Arguments
-
-Return value
-
-Description
-
-### Level 2 - Matrix-vector operations
-### Level 3 - Matrix-matrix operations
 
 ## Utilities
 ## Input/Output
