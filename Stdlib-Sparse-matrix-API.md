@@ -191,7 +191,7 @@ subroutine sparse_matmul_csr (a, b, c)
 
   call Sparse_matmul (a_coo, b_coo, c_coo)
   
-  call Sparse_Matrix_COO_CSR (c_coo, c)
+  call Sparse_Matrix_COO_to_CSR (c_coo, c)
 
 end subroutine sparse_matmul_csr
 ```
