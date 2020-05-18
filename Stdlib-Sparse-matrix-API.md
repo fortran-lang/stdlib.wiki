@@ -70,6 +70,32 @@ ja An integer array of size nnz containing the column indices of the elements a_
 
 ia An integer array of size n+1 containing the index in the arrays values and ja where each row starts. The value at ia(n+1)  always has the value ia(1)+nnz.
 
+**The Sparse_CSR_t type**
+```javascript
+type :: Sparse_Matrix_CSR_t
+   complex (kind = prec), allocatable, dimension (:) :: values
+   integer, allocatable, dimension (:) :: ja
+   integer, allocatable, dimension (:) :: ia
+end type Sparse_Matrix_COO_t
+```
+Attributes
+
+**Need to discuss sizes for _integer_.
+***
+**values** Complex, dynamically allocated, rank 1 array.
+
+The non-zero values of the matrix A in any order.
+
+***
+**ja** Integer, dynamically allocated, rank 1 array.
+
+The column indices of the elements a_ij.
+
+***
+**ia** Integer, dynamically allocated, rank 1 array.
+
+The indices in the arrays values and ja where each row starts.
+
 ### Compressed Sparse Column (CSC)
 This format is similar to the CSR format described previously. The difference is that instead of storing row values we store column values in the array values. The exact description of this format is given below.
 
@@ -80,6 +106,32 @@ values	A real/complex array of size nnz containing the matrix elements a_ij stor
 ia 	An integer array of size nnz containing the row indices of the elements a_ij as stored in the array values.
 
 ja	An integer array of size m+1 containing the index in the arrays values and ia where each column starts. The value at ja(m+1)  always has the value ja(1)+nnz.
+
+**The Sparse_CSC_t type**
+```javascript
+type :: Sparse_Matrix_CSR_t
+   complex (kind = prec), allocatable, dimension (:) :: values
+   integer, allocatable, dimension (:) :: ja
+   integer, allocatable, dimension (:) :: ia
+end type Sparse_Matrix_COO_t
+```
+Attributes
+
+**Need to discuss sizes for _integer_.
+***
+**values** Complex, dynamically allocated, rank 1 array.
+
+The non-zero values of the matrix A in any order.
+
+***
+**ja** Integer, dynamically allocated, rank 1 array.
+
+The indices in the arrays values and ia where each column starts.
+
+***
+**ia** Integer, dynamically allocated, rank 1 array.
+
+The row indices of the elements a_ij.
 
 ## Sorting
 ## Creational subroutines
