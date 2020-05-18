@@ -190,6 +190,9 @@ Description
 ### Sparse_matmul_coo
 The subroutine Sparse_matmul_coo performs matrix multiplication of two Sparse_Matrix_COO_t.
 
+The input matrices A and B must be previously initialized and have the correct dimensions. The output matrix C is initialized inside Sparse_matmul_coo. If C is already initialized when calling this subroutine, then on output
+all previous information in it will have been overwritten.
+
 **Syntax**
 
 CALL Sparse_matmul_coo (A, B, C, err)
