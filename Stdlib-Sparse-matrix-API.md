@@ -181,17 +181,17 @@ end interface sparse_matmul
 
 subroutine sparse_matmul_csr (a, b, c)
   ! Arguments
-  type (Sparse_CSR_t), intent (in)  :: a, b
-  type (Sparse_CSR_t), intent (out) :: c
+  type (Sparse_Matrix_CSR_t), intent (in)  :: a, b
+  type (Sparse_Matrix_CSR_t), intent (out) :: c
   ! Local variables
-  type (Sparse_COO_t) :: a_coo, b_coo, c_coo
+  type (Sparse_Matrix_COO_t) :: a_coo, b_coo, c_coo
 
-  call Sparse_CSR_to_COO (a, a_coo)
-  call Sparse_CSR_to_COO (b, b_coo)
+  call Sparse_Matrix_CSR_to_COO (a, a_coo)
+  call Sparse_Matrix_CSR_to_COO (b, b_coo)
 
   call Sparse_matmul (a_coo, b_coo, c_coo)
   
-  call Sparse_COO_CSR (c_coo, c)
+  call Sparse_Matrix_COO_CSR (c_coo, c)
 
 end subroutine sparse_matmul_csr
 ```
