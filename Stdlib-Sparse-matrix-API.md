@@ -231,13 +231,30 @@ program Test_sparse
 end program Test_sparse
 ```
 
-```javascript
-interface sparse_matmul
-   module procedure sparse_matmul_csr
-   module procedure sparse_matmul_ccr
-   module procedure sparse_matmul_coo
-end interface sparse_matmul
+### Sparse_matmul_csr
+The subroutine Sparse_matmul_csr performs matrix multiplication of two Sparse_Matrix_CSR_t.
+Actually this subroutine is written using Sparse_matmul_coo. On input, matrices A and B are converted
+to Sparse_matmul_coo_t, then Sparse_matmul_coo es called and the result is converted back to Sparse_Matrix_CSR_t.
 
+The input matrices A and B must be previously initialized and have the correct dimensions. The output matrix C is initialized inside Sparse_matmul_csr. If C is already initialized when calling this subroutine, then on output
+all previous information in it will have been overwritten.
+
+**Syntax**
+
+CALL Sparse_matmul_csr (A, B, C, err)
+
+**Arguments**
+
+&nbsp;&nbsp;&nbsp; A &nbsp;&nbsp;&nbsp; A Sparse_Matrix_CSR_t. 
+
+&nbsp;&nbsp;&nbsp; B &nbsp;&nbsp;&nbsp; A Sparse_Matrix_CSR_t.
+
+&nbsp;&nbsp;&nbsp; C &nbsp;&nbsp;&nbsp; A Sparse_Matrix_CSR_t.
+
+&nbsp;&nbsp;&nbsp; err &nbsp;&nbsp; Integer, scalar, 0 if no error occurred.
+
+**Implementation**
+```javascript
 subroutine sparse_matmul_csr (a, b, c)
   ! Arguments
   type (Sparse_Matrix_CSR_t), intent (in)  :: a, b
@@ -254,6 +271,57 @@ subroutine sparse_matmul_csr (a, b, c)
 
 end subroutine sparse_matmul_csr
 ```
+
+### Sparse_matmul_csc
+The subroutine Sparse_matmul_csc performs matrix multiplication of two Sparse_Matrix_CSC_t.
+Actually this subroutine is written using Sparse_matmul_coo. On input, matrices A and B are converted
+to Sparse_matmul_coo_t, then Sparse_matmul_coo es called and the result is converted back to Sparse_Matrix_CSC_t.
+
+The input matrices A and B must be previously initialized and have the correct dimensions. The output matrix C is initialized inside Sparse_matmul_csr. If C is already initialized when calling this subroutine, then on output
+all previous information in it will have been overwritten.
+
+**Syntax**
+
+CALL Sparse_matmul_csc (A, B, C, err)
+
+**Arguments**
+
+&nbsp;&nbsp;&nbsp; A &nbsp;&nbsp;&nbsp; A Sparse_Matrix_CSC_t. 
+
+&nbsp;&nbsp;&nbsp; B &nbsp;&nbsp;&nbsp; A Sparse_Matrix_CSC_t.
+
+&nbsp;&nbsp;&nbsp; C &nbsp;&nbsp;&nbsp; A Sparse_Matrix_CSC_t.
+
+&nbsp;&nbsp;&nbsp; err &nbsp;&nbsp; Integer, scalar, 0 if no error occurred.
+
+**Implementation**
+```javascript
+subroutine sparse_matmul_csc (a, b, c)
+  ! Arguments
+  type (Sparse_Matrix_CSC_t), intent (in)  :: a, b
+  type (Sparse_Matrix_CSC_t), intent (out) :: c
+  ! Local variables
+  type (Sparse_Matrix_COO_t) :: a_coo, b_coo, c_coo
+
+  call Sparse_Matrix_CSR_to_CSC (a, a_coo)
+  call Sparse_Matrix_CSR_to_CSC (b, b_coo)
+
+  call Sparse_matmul (a_coo, b_coo, c_coo)
+  
+  call Sparse_Matrix_COO_to_CSC (c_coo, c)
+
+end subroutine sparse_matmul_csc
+```
+
+### Generic interface for Sparse_matmul
+
+```javascript
+interface sparse_matmul
+   module procedure sparse_matmul_csr
+   module procedure sparse_matmul_ccr
+   module procedure sparse_matmul_coo
+end interface sparse_matmul
+
 
 ## Utilities
 ## Input/Output
