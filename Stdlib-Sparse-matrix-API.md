@@ -86,11 +86,11 @@ ja	An integer array of size m+1 containing the index in the arrays values and ia
 ### Sparse_matrix_create_coo
 The subroutine Sparse_matrix_create_coo initializes a variable of type Sparse_Matrix_COO_t.
 
-Syntax
+**Syntax**
 
 CALL Sparse_matrix_create_coo (A, m, n, nnz, err)
 
-Arguments
+**Arguments**
 
 &nbsp;&nbsp;&nbsp; A &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; The new matrix to be created.
 
@@ -100,7 +100,7 @@ Arguments
 
 &nbsp;&nbsp;&nbsp; err &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Integer, scalar, 0 if no error occurred.
 
-Example
+**Example**
 ```javascript
 program Test_sparse
    type (Sparse_Matrix_COO_t) :: A
