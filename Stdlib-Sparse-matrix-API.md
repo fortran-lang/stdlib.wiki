@@ -321,7 +321,7 @@ interface sparse_matmul
    module procedure sparse_matmul_ccr
    module procedure sparse_matmul_coo
 end interface sparse_matmul
-
+```
 
 ## Utilities
 ## Input/Output
