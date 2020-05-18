@@ -199,13 +199,13 @@ CALL Sparse_matmul_coo (A, B, C, err)
 
 **Arguments**
 
-&nbsp;&nbsp;&nbsp; A &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; A Sparse_Matrix_COO_t. 
+&nbsp;&nbsp;&nbsp; A &nbsp;&nbsp;&nbsp; A Sparse_Matrix_COO_t. 
 
 &nbsp;&nbsp;&nbsp; B &nbsp;&nbsp;&nbsp; A Sparse_Matrix_COO_t.
 
-&nbsp;&nbsp;&nbsp; C &nbsp;&nbsp;&nbsp;&nbsp; A Sparse_Matrix_COO_t.
+&nbsp;&nbsp;&nbsp; C &nbsp;&nbsp;&nbsp; A Sparse_Matrix_COO_t.
 
-&nbsp;&nbsp;&nbsp; err &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Integer, scalar, 0 if no error occurred.
+&nbsp;&nbsp;&nbsp; err &nbsp;&nbsp; Integer, scalar, 0 if no error occurred.
 
 **Example**
 ```javascript
