@@ -17,6 +17,7 @@ https://github.com/fortran-lang/stdlib/issues/38
   * [Level 3 - Matrix-matrix operations](#level-3---matrix-matrix-operations)
 - [Utilities](#utilities)
 - [Input/Output](#input-output)
+- [Sorting](#sorting)
 - [References](#references)
 
 ## Goals
@@ -133,7 +134,6 @@ The indices in the arrays values and ia where each column starts.
 
 The row indices of the elements a_ij.
 
-## Sorting
 ## Creational subroutines
 ### Sparse_matrix_create_coo
 The subroutine Sparse_matrix_create_coo initializes a variable of type Sparse_Matrix_COO_t.
@@ -325,6 +325,7 @@ end interface sparse_matmul
 
 ## Utilities
 ## Input/Output
+## Sorting
 
 ## References
 Saad, Y., SPARSKIT: A basic tool kit for sparse matrix computation, 1994.https://www-users.cs.umn.edu/~saad/software/SPARSKIT/
