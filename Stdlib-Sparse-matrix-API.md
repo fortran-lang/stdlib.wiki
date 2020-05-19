@@ -259,6 +259,20 @@ CALL Sparse_matmul_coo (A, B, C, err)
 
 &nbsp;&nbsp;&nbsp; err &nbsp;&nbsp; Integer, scalar, 0 if no error occurred.
 
+**Implementation**
+```javascript
+subroutine Sparse_matmul_coo (A, B, C)
+   type (Sparse_Matrix_COO_t), intent (in)  :: A, B
+   type (Sparse_Matrix_COO_t), intent (out) :: C
+
+   ! Call low level Sparse_matmul_coo
+   ! Matrix C is initialized in Sparse_matmul_coo
+   call Sparse_matmul_coo (A%rows, A%columns, A%values, &
+                           B%rows, B%columns, B%values, &
+                           C%rows, C%columns, C%values, ierr)
+end subroutine Sparse_matmul_coo
+```
+
 **Example**
 ```javascript
 program Test_sparse
@@ -278,7 +292,8 @@ program Test_sparse
 
    !...Populate matrices A and B
 
-   call Sparse_matmul_coo (A, B, C, ierr) ! Matrix C is initialized in Sparse_matmul_coo
+   ! Matrix C is initialized in Sparse_matmul_coo
+   call Sparse_matmul_coo (A, B, C, ierr)
 
 end program Test_sparse
 ```
