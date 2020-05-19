@@ -187,7 +187,59 @@ Description
 ### Level 2 - Matrix-vector operations
 ### Level 3 - Matrix-matrix operations
 
-### Sparse_matmul_coo
+### Sparse_matmul_coo (Low level)
+The subroutine Sparse_matmul_coo performs matrix multiplication of two COO sparse matrices.
+
+The input values A_i, A_j, A_values and B_i, B_j, B_values must be previously initialized and have the correct dimensions. The output matrix variables (C_i, C_j, C_values) are initialized inside Sparse_matmul_coo, if already initialized when calling this subroutine, then on output all previous information in them will have been overwritten.
+
+**Syntax**
+
+CALL Sparse_matmul_coo (A_i, A_j, A_values, B_i, B_j, B_values, C_i, C_j, C_values, err)
+
+**Arguments**
+
+&nbsp;&nbsp;&nbsp; A_i &nbsp;&nbsp;&nbsp; Row indices of input matrix A. 
+
+&nbsp;&nbsp;&nbsp; A_j &nbsp;&nbsp;&nbsp; Column indices of input matrix A.
+
+&nbsp;&nbsp;&nbsp; A_values &nbsp;&nbsp;&nbsp; Nonzero values of input matrix A.
+
+&nbsp;&nbsp;&nbsp; B_i &nbsp;&nbsp;&nbsp; Row indices of input matrix B. 
+
+&nbsp;&nbsp;&nbsp; B_j &nbsp;&nbsp;&nbsp; Column indices of input matrix B.
+
+&nbsp;&nbsp;&nbsp; B_values &nbsp;&nbsp;&nbsp; Nonzero values of input matrix B.
+
+&nbsp;&nbsp;&nbsp; C_i &nbsp;&nbsp;&nbsp; Row indices of input matrix C. 
+
+&nbsp;&nbsp;&nbsp; C_j &nbsp;&nbsp;&nbsp; Column indices of input matrix C.
+
+&nbsp;&nbsp;&nbsp; C_values &nbsp;&nbsp;&nbsp; Nonzero values of input matrix C.
+
+&nbsp;&nbsp;&nbsp; err &nbsp;&nbsp; Integer, scalar, 0 if no error occurred.
+
+**Example**
+```javascript
+program Test_sparse
+   integer :: A_i, A_j, B_i, B_j, C_i, C_j
+   real (kind = prec) :: A_values, B_values, C_values
+   integer :: ierr
+   integer :: m, n, nnz
+
+   m = 100; n = 300; nnz = 952
+   allocate (A_i(nnz), A_j(nnz), A_values(nnz))
+
+   m = 300; n = 500; nnz = 1320
+   allocate (B_i(nnz), B_j(nnz), B_values(nnz))
+
+   !...Populate matrices A and B
+
+   call Sparse_matmul_coo (A_i, A_j, A_values, B_i, B_j, B_values, C_i, C_j, C_values, ierr) ! Matrix C is initialized in Sparse_matmul_coo
+
+end program Test_sparse
+```
+
+### Sparse_matmul_coo (Middle level)
 The subroutine Sparse_matmul_coo performs matrix multiplication of two Sparse_Matrix_COO_t.
 
 The input matrices A and B must be previously initialized and have the correct dimensions. The output matrix C is initialized inside Sparse_matmul_coo. If C is already initialized when calling this subroutine, then on output
