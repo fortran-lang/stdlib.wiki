@@ -298,7 +298,68 @@ program Test_sparse
 end program Test_sparse
 ```
 
-### Sparse_matmul_csr 
+### Sparse_matmul_csr (Low level)
+The subroutine Sparse_matmul_csr performs matrix multiplication of two CSR matrices (A, B).
+Actually this subroutine is written using Sparse_matmul_coo. On input, matrices A and B are converted
+to COO representation, then Sparse_matmul_coo is called, then the result is converted back to CSR format.
+
+The input matrices A and B must be previously initialized and have the correct dimensions. The output matrix C is initialized inside Sparse_matmul_csr. If C is already initialized when calling this subroutine, then on output
+all previous information in it will have been overwritten.
+
+**Syntax**
+
+CALL Sparse_matmul_csr (A_ja, A_ia, A_values, B_ja, B_ia, B_values, C_ja, C_ia, C_values, err)
+
+**Arguments**
+
+&nbsp;&nbsp;&nbsp; A_ja &nbsp;&nbsp;&nbsp; Column indices of the elements a_ij. 
+
+&nbsp;&nbsp;&nbsp; A_ia &nbsp;&nbsp;&nbsp; Index in the arrays values and A_ja where each row starts. 
+
+&nbsp;&nbsp;&nbsp; A_values &nbsp;&nbsp;&nbsp; Contains the matrix elements a_ij stored row by row from row 1 to row n. 
+
+&nbsp;&nbsp;&nbsp; B_ja &nbsp;&nbsp;&nbsp; Column indices of the elements b_ij. 
+
+&nbsp;&nbsp;&nbsp; B_ia &nbsp;&nbsp;&nbsp; Index in the arrays values and B_ja where each row starts. 
+
+&nbsp;&nbsp;&nbsp; B_values &nbsp;&nbsp;&nbsp; Contains the matrix elements b_ij stored row by row from row 1 to row n. 
+
+&nbsp;&nbsp;&nbsp; err &nbsp;&nbsp; Integer, scalar, 0 if no error occurred.
+
+
+&nbsp;&nbsp;&nbsp; C_ia &nbsp;&nbsp;&nbsp; Index in the arrays values and C_ja where each row starts. 
+
+&nbsp;&nbsp;&nbsp; C_values &nbsp;&nbsp;&nbsp; Contains the matrix elements c_ij stored row by row from row 1 to row n. 
+
+&nbsp;&nbsp;&nbsp; err &nbsp;&nbsp; Integer, scalar, 0 if no error occurred.
+
+**Implementation**
+```javascript
+subroutine sparse_matmul_csr (A_ja, A_ia, A_values, B_ja, B_ia, B_values, C_ja, C_ia, C_values, ierr)
+  ! Arguments
+  integer, intent (in)  :: A_ja, A_ia, B_ja, B_ia
+  integer, intent (out) :: C_ja, C_ia
+  real (kind = prec), intent (in)  :: A_values, B_values
+  real (kind = prec), intent (out) :: C_values
+  ! Local variables
+  integer, allocatable, dimension (:) :: A_rows_coo, A_cols_coo
+  integer, allocatable, dimension (:) :: B_rows_coo, B_cols_coo
+  integer, allocatable, dimension (:) :: C_rows_coo, C_cols_coo
+  real (kind = prec), dimension (:) :: A_values_coo, B_values_coo, C_values_coo
+
+  call Sparse_Matrix_CSR_to_COO (A_ja, A_ia, A_values, A_rows_coo, A_cols_coo, A_values_coo)
+  call Sparse_Matrix_CSR_to_COO (B_ja, B_ia, B_values, B_rows_coo, B_cols_coo, B_values_coo)
+
+  call Sparse_matmul (A_rows_coo, A_cols_coo, A_values_coo, &
+                      B_rows_coo, B_cols_coo, B_values_coo, &
+                      C_rows_coo, C_cols_coo, C_values_coo, ierr)
+  
+  call Sparse_Matrix_COO_to_CSR (C_rows_coo, C_cols_coo, C_values_coo, C_ja, C_ia, C_values, ierr)
+
+end subroutine sparse_matmul_csr
+```
+
+### Sparse_matmul_csr (Middle level)
 The subroutine Sparse_matmul_csr performs matrix multiplication of two Sparse_Matrix_CSR_t.
 Actually this subroutine is written using Sparse_matmul_coo. On input, matrices A and B are converted
 to Sparse_matmul_coo_t, then Sparse_matmul_coo es called and the result is converted back to Sparse_Matrix_CSR_t.
