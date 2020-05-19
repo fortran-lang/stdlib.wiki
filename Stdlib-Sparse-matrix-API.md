@@ -38,7 +38,7 @@ columns  An integer array of size nnz containing the column indices of the eleme
 **The Sparse_COO_t type**
 ```javascript
 type :: Sparse_Matrix_COO_t
-   complex (kind = prec), allocatable, dimension (:) :: values
+   real (kind = prec), allocatable, dimension (:) :: values
    integer, allocatable, dimension (:) :: rows
    integer, allocatable, dimension (:) :: columns
 end type Sparse_Matrix_COO_t
@@ -47,7 +47,7 @@ Attributes
 
 **Need to discuss sizes for _integer_.
 ***
-**values** Complex, dynamically allocated, rank 1 array.
+**values** real, dynamically allocated, rank 1 array.
 
 The non-zero values of the matrix A in any order.
 
@@ -74,7 +74,7 @@ ia An integer array of size n+1 containing the index in the arrays values and ja
 **The Sparse_CSR_t type**
 ```javascript
 type :: Sparse_Matrix_CSR_t
-   complex (kind = prec), allocatable, dimension (:) :: values
+   real (kind = prec), allocatable, dimension (:) :: values
    integer, allocatable, dimension (:) :: ja
    integer, allocatable, dimension (:) :: ia
 end type Sparse_Matrix_COO_t
@@ -83,7 +83,7 @@ Attributes
 
 **Need to discuss sizes for _integer_.
 ***
-**values** Complex, dynamically allocated, rank 1 array.
+**values** real, dynamically allocated, rank 1 array.
 
 The non-zero values of the matrix A in any order.
 
@@ -111,7 +111,7 @@ ja	An integer array of size m+1 containing the index in the arrays values and ia
 **The Sparse_CSC_t type**
 ```javascript
 type :: Sparse_Matrix_CSR_t
-   complex (kind = prec), allocatable, dimension (:) :: values
+   real (kind = prec), allocatable, dimension (:) :: values
    integer, allocatable, dimension (:) :: ja
    integer, allocatable, dimension (:) :: ia
 end type Sparse_Matrix_COO_t
@@ -120,7 +120,7 @@ Attributes
 
 **Need to discuss sizes for _integer_.
 ***
-**values** Complex, dynamically allocated, rank 1 array.
+**values** real, dynamically allocated, rank 1 array.
 
 The non-zero values of the matrix A in any order.
 
@@ -298,7 +298,7 @@ program Test_sparse
 end program Test_sparse
 ```
 
-### Sparse_matmul_csr
+### Sparse_matmul_csr 
 The subroutine Sparse_matmul_csr performs matrix multiplication of two Sparse_Matrix_CSR_t.
 Actually this subroutine is written using Sparse_matmul_coo. On input, matrices A and B are converted
 to Sparse_matmul_coo_t, then Sparse_matmul_coo es called and the result is converted back to Sparse_Matrix_CSR_t.
