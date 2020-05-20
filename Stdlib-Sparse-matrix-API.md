@@ -221,8 +221,8 @@ CALL Sparse_matmul_coo (A_i, A_j, A_values, B_i, B_j, B_values, C_i, C_j, C_valu
 **Example**
 ```javascript
 program Test_sparse
-   integer :: A_i, A_j, B_i, B_j, C_i, C_j
-   real (kind = prec) :: A_values, B_values, C_values
+   integer, allocatable, dimension (:) :: A_i, A_j, B_i, B_j, C_i, C_j
+   real (kind = prec), allocatable, dimension (:) :: A_values, B_values, C_values
    integer :: ierr
    integer :: m, n, nnz
 
@@ -337,10 +337,10 @@ CALL Sparse_matmul_csr (A_ja, A_ia, A_values, B_ja, B_ia, B_values, C_ja, C_ia, 
 ```javascript
 subroutine sparse_matmul_csr (A_ja, A_ia, A_values, B_ja, B_ia, B_values, C_ja, C_ia, C_values, ierr)
   ! Arguments
-  integer, intent (in)  :: A_ja, A_ia, B_ja, B_ia
-  integer, intent (out) :: C_ja, C_ia
-  real (kind = prec), intent (in)  :: A_values, B_values
-  real (kind = prec), intent (out) :: C_values
+  integer, dimension (:), intent (in)  :: A_ja, A_ia, B_ja, B_ia
+  integer, allocatable, dimension (:), intent (out) :: C_ja, C_ia
+  real (kind = prec), dimension (:), intent (in)  :: A_values, B_values
+  real (kind = prec), allocatable, dimension (:), intent (out) :: C_values
   ! Local variables
   integer, allocatable, dimension (:) :: A_rows_coo, A_cols_coo
   integer, allocatable, dimension (:) :: B_rows_coo, B_cols_coo
