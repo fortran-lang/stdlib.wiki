@@ -345,7 +345,7 @@ subroutine sparse_matmul_csr (A_ja, A_ia, A_values, B_ja, B_ia, B_values, C_ja, 
   integer, allocatable, dimension (:) :: A_rows_coo, A_cols_coo
   integer, allocatable, dimension (:) :: B_rows_coo, B_cols_coo
   integer, allocatable, dimension (:) :: C_rows_coo, C_cols_coo
-  real (kind = prec), dimension (:) :: A_values_coo, B_values_coo, C_values_coo
+  real (kind = prec), allocatable, dimension (:) :: A_values_coo, B_values_coo, C_values_coo
 
   call Sparse_Matrix_CSR_to_COO (A_ja, A_ia, A_values, A_rows_coo, A_cols_coo, A_values_coo)
   call Sparse_Matrix_CSR_to_COO (B_ja, B_ia, B_values, B_rows_coo, B_cols_coo, B_values_coo)
