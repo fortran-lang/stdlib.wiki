@@ -20,5 +20,9 @@ Potential related issues:
 
 Short description: POSIX and Windows API integration for file system and OS operations, subprocesses
 
-@awvwgk: could you elaborate on this topic, please?
+Potential related issues:
+[#22](https://github.com/fortran-lang/stdlib/issues/22),
+[#308](https://github.com/fortran-lang/stdlib/issues/308)
 
+Potential related discussion:
+[!439](https://fortran-lang.discourse.group/t/ideas-for-command-module/439)
